@@ -1,43 +1,38 @@
+<p align="center">
+  <img src="logo.png" width="200">
+</p>
+
 # ProChat Bot 🇵🇱
 
-Witaj w oficjalnej dokumentacji **ProChat Bot** — wielofunkcyjnego bota Discord oferującego narzędzia administracyjne, systemy społecznościowe oraz funkcje ułatwiające zarządzanie serwerem.
+Witaj w oficjalnej dokumentacji **ProChat Bot** — wielofunkcyjnego bota Discord oferującego narzędzia administracyjne, systemy społecznościowe i funkcje ułatwiające zarządzanie serwerem.
 
 ## 📋 Główne funkcje
 
-* 💰 System ekonomii (portfel, bank, kasyno, sklep z rolami, firmy)
-* 📈 System poziomów i XP
-* 🎭 System RolePlay (dokumenty, pojazdy, policja, prawo jazdy, pozwolenia)
-* 🎫 System ticketów i kanały wsparcia
-* 🛡️ Auto-Moderacja
-* 👋 Powitania i pożegnania
-* 📋 Logi serwera
-* 🤖 Auto-odpowiedzi
-* 🎮 Gry i minigry
-* 🚀 Regularne aktualizacje
+- 💰 System ekonomii (portfel, bank, kasyno, sklep z rolami, firmy)
+- 📈 System poziomów i XP
+- 🎭 System RolePlay (dokumenty, pojazdy, policja, prawo jazdy, pozwolenia na broń)
+- 🎫 System ticketów i kanały wsparcia
+- 🛡️ Auto-Moderacja
+- 👋 Powitania i pożegnania
+- 📋 Logi serwera
+- 🤖 Auto-odpowiedzi
+- 🎮 Gry i minigry
+- 🚀 Regularne aktualizacje
 
 ## 📚 Dokumentacja
 
-Pełna lista komend dostępna jest poprzez komendę:
+| Plik | Opis |
+|---|---|
+| [COMMANDS.md](COMMANDS.md) | Pełna lista komend |
+| [FAQ.md](FAQ.md) | Najczęściej zadawane pytania |
+| [CHANGELOG.md](CHANGELOG.md) | Historia zmian |
 
-`/pomoc`
-
-lub
-
-`/help`
-
-bezpośrednio na serwerze Discord z dodanym botem.
+Pełna lista komend dostępna jest też bezpośrednio na serwerze przez `/pomoc` lub `/help`.
 
 ## 🔗 Przydatne linki
 
-🌐 Strona internetowa
-https://prochat-bot.netlify.app/
-
-💬 Serwer wsparcia
-https://discord.com/invite/nFMe82sH5b
-
-## 🐞 Zgłaszanie błędów
-
-Jeżeli znalazłeś błąd lub masz pomysł na nową funkcję, utwórz zgłoszenie w zakładce **Issues**.
+- 🌐 [Strona internetowa](https://prochat-bot.netlify.app/)
+- 💬 [Serwer wsparcia](https://discord.com/invite/nFMe82sH5b)
 
 ## 📜 Licencja
 
